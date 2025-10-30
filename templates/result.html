@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ movie.Title }} - Movie Info</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>{{ movie.Title }} ({{ movie.Year }})</h1>
+        <img src="{{ movie.Poster }}" alt="Movie Poster" width="300">
+        <p><strong>Genre:</strong> {{ movie.Genre }}</p>
+        <p><strong>Director:</strong> {{ movie.Director }}</p>
+        <p><strong>Actors:</strong> {{ movie.Actors }}</p>
+        <p><strong>IMDb Rating:</strong> ⭐ {{ movie.imdbRating }}</p>
+        <p><strong>Plot:</strong> {{ movie.Plot }}</p>
+        <a href="/">🔙 Kembali</a>
+    </div>
+</body>
+</html>
